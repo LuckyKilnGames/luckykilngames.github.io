@@ -1,0 +1,203 @@
+/* Lucky Kiln Games site. Fredoka (SIL OFL, see fonts/OFL.txt) for headings. */
+@font-face {
+  font-family: 'Fredoka';
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/fredoka-700.woff2') format('woff2');
+}
+
+:root {
+  --bg: #fbf4ea;
+  --card: #ffffff;
+  --ink: #2f1d14;
+  --ink-dim: #6e5646;
+  --line: #ead9c6;
+  --accent: #c8382a;
+  --accent-ink: #ffffff;
+  --kiln: #e0782f;
+  --link: #b3311f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d130e;
+    --card: #2a1c15;
+    --ink: #f6e9da;
+    --ink-dim: #c4ab97;
+    --line: #42302a;
+    --accent: #e8584a;
+    --accent-ink: #1d130e;
+    --kiln: #f0954f;
+    --link: #ff9a7f;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+a {
+  color: var(--link);
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header.site {
+  border-bottom: 1px solid var(--line);
+}
+
+header.site .wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+
+main {
+  padding: 32px 0 56px;
+}
+
+h1 {
+  font-size: clamp(30px, 6vw, 42px);
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 36px 0 8px;
+}
+
+h3 {
+  font-size: 19px;
+  margin: 22px 0 4px;
+}
+
+p,
+ul {
+  margin: 0 0 14px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+.dim {
+  color: var(--ink-dim);
+}
+
+.summary {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--kiln);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin: 20px 0 8px;
+}
+
+.summary ul {
+  margin: 0;
+}
+
+.game {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 28px 0;
+}
+
+.game img {
+  width: 112px;
+  height: 112px;
+  border-radius: 24px;
+  flex: none;
+}
+
+.game h2 {
+  margin: 0 0 4px;
+}
+
+.game p {
+  margin: 0 0 10px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 15px;
+}
+
+footer.site {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 32px;
+  font-size: 14px;
+  color: var(--ink-dim);
+}
+
+@media (max-width: 520px) {
+  .game {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .links {
+    justify-content: center;
+  }
+}
